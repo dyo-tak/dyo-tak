@@ -1,4 +1,6 @@
 ## Hi there 👋, I'm Dyotak
+
+<!--
 <img width="1950" height="701" alt="image" src="https://github.com/user-attachments/assets/8323a048-c22a-4202-8a8e-7d315a52229e" />
 
 
